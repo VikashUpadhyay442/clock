@@ -1,0 +1,27 @@
+body{
+    background-image: url(buildings-shining-in-the-dark-city-background-8yr1xh0mgoprr11z.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#clock{
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(5px);
+    width: 100%;
+    background-color: rgba(196, 195, 195, 0.171);
+    padding: 5px;
+}
